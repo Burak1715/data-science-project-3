@@ -13,7 +13,7 @@ Aşağıdaki komutları sıtrayla çalıştırınız.
 * python watch.py => Python run all tests
 
 ## Bonus
-* Eğer daha detaylı bir şekilde testlerin içerisine bakmak isterseniz
+* Eğer daha detaylı bir şekilde testlerin içerisine bakmak isterseniz 
 * pytest .\tests\test_question.py -s -v 
 
 ### Projeye Başlamadan Önce
